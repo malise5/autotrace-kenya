@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-labelledby="t d" font-family="'IBM Plex Sans', Arial, sans-serif">
+  <title id="t">DEMO DOCUMENT — fictional service invoice</title>
+  <desc id="d">Illustrated garage service invoice listing parts and labour. Fictional demo content.</desc>
+  <rect width="600" height="800" fill="#FFFFFF"/>
+  <text x="40" y="64" font-size="24" font-weight="700" fill="#0F172A">DEMO Garage</text>
+  <text x="40" y="88" font-size="13" fill="#475569">Service invoice · Fictional workshop</text>
+  <text x="560" y="64" font-size="20" font-weight="700" fill="#2563EB" text-anchor="end">INVOICE</text>
+  <text x="560" y="88" font-size="13" fill="#475569" text-anchor="end">No. INV-••••-•••</text>
+  <line x1="40" y1="112" x2="560" y2="112" stroke="#CBD5E1"/>
+  <g font-size="13" fill="#0F172A">
+    <text x="40" y="142" fill="#475569">Vehicle</text><text x="140" y="142">Passenger car</text>
+    <text x="320" y="142" fill="#475569">Odometer</text><text x="420" y="142">As recorded</text>
+  </g>
+  <rect x="40" y="170" width="520" height="34" fill="#F1F5F9"/>
+  <g font-size="13" font-weight="600" fill="#0F172A">
+    <text x="52" y="192">Description</text><text x="380" y="192" text-anchor="end">Qty</text><text x="548" y="192" text-anchor="end">Amount</text>
+  </g>
+  <g font-size="13" fill="#334155">
+    <text x="52" y="232">Parts — as listed in the service record</text><text x="380" y="232" text-anchor="end">1</text><text x="548" y="232" text-anchor="end">•,•••</text>
+    <line x1="40" y1="246" x2="560" y2="246" stroke="#E2E8F0"/>
+    <text x="52" y="274">Consumables</text><text x="380" y="274" text-anchor="end">1</text><text x="548" y="274" text-anchor="end">•••</text>
+    <line x1="40" y1="288" x2="560" y2="288" stroke="#E2E8F0"/>
+    <text x="52" y="316">Workshop supplies</text><text x="380" y="316" text-anchor="end">1</text><text x="548" y="316" text-anchor="end">•••</text>
+    <line x1="40" y1="330" x2="560" y2="330" stroke="#E2E8F0"/>
+    <text x="52" y="358">Labour</text><text x="380" y="358" text-anchor="end">1</text><text x="548" y="358" text-anchor="end">•,•••</text>
+    <line x1="40" y1="372" x2="560" y2="372" stroke="#E2E8F0"/>
+  </g>
+  <g font-size="14" fill="#0F172A">
+    <text x="420" y="410" text-anchor="end">Total</text><text x="548" y="410" text-anchor="end" font-weight="700">••,•••</text>
+  </g>
+  <text x="40" y="700" font-size="12" fill="#64748B">Amounts are masked. Work done is listed in the AutoTrace report.</text>
+  <g transform="translate(300 430) rotate(-18)" opacity="0.88"><rect x="-230" y="-42" width="460" height="84" rx="8" fill="#F5F3FF" fill-opacity="0.82" stroke="#7C3AED" stroke-width="5"/><text x="0" y="-4" text-anchor="middle" font-size="27" font-weight="700" fill="#7C3AED" letter-spacing="1">DEMO DOCUMENT — fictional</text><text x="0" y="26" text-anchor="middle" font-size="16" font-weight="600" fill="#7C3AED">Not a real record. For demonstration only.</text></g>
+</svg>

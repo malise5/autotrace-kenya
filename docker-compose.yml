@@ -1,0 +1,18 @@
+services:
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        NEXT_PUBLIC_API_BASE_URL: ${NEXT_PUBLIC_API_BASE_URL:-/api/demo/v1}
+        NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:-http://localhost:3000}
+        DEMO_MODE: ${DEMO_MODE:-true}
+    ports:
+      - "3000:3000"
+    # The image defaults to DEMO_MODE=false; this service is the demo preview, so it opts in.
+    # These values take precedence over frontend/.env; override them from the shell instead.
+    environment:
+      DEMO_MODE: ${DEMO_MODE:-true}
+      API_INTERNAL_BASE_URL: ${API_INTERNAL_BASE_URL:-http://localhost:3000/api/demo/v1}
+    env_file:
+      - path: frontend/.env
+        required: false

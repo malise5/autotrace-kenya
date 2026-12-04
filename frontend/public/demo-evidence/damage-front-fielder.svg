@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" role="img" aria-labelledby="t d" font-family="'IBM Plex Sans', Arial, sans-serif">
+  <title id="t">DEMO DOCUMENT — fictional front damage illustration</title>
+  <desc id="d">Stylised drawing of a car seen from the front, with severe front damage and moderate damage on the left side highlighted. An illustration, not a photograph.</desc>
+  <rect width="800" height="520" fill="#F8FAFC"/>
+  <text x="32" y="44" font-size="18" font-weight="700" fill="#0F172A">Front damage illustration</text>
+  <text x="32" y="68" font-size="13" fill="#475569">Drawn from the recorded accident description · Not a photograph</text>
+  <g transform="translate(400 300)" fill="none" stroke="#334155" stroke-width="3" stroke-linejoin="round">
+    <path d="M-250 80 L-250 10 Q-240 -40 -190 -50 L-140 -120 Q-130 -135 -110 -135 L110 -135 Q130 -135 140 -120 L190 -50 Q240 -40 250 10 L250 80 Z" fill="#FFFFFF"/>
+    <path d="M-125 -118 L125 -118 L165 -55 L-165 -55 Z" fill="#E2E8F0"/>
+    <rect x="-100" y="-10" width="200" height="44" rx="6" fill="#F1F5F9"/>
+    <line x1="-90" y1="2" x2="90" y2="2"/><line x1="-90" y1="14" x2="90" y2="14"/><line x1="-90" y1="26" x2="90" y2="26"/>
+    <ellipse cx="-180" cy="0" rx="42" ry="22" fill="#FEF9C3"/>
+    <ellipse cx="180" cy="0" rx="42" ry="22" fill="#FEF9C3"/>
+    <rect x="-250" y="50" width="500" height="30" rx="8" fill="#E2E8F0"/>
+    <rect x="-230" y="80" width="60" height="50" rx="8" fill="#334155"/>
+    <rect x="170" y="80" width="60" height="50" rx="8" fill="#334155"/>
+  </g>
+  <g>
+    <path d="M150 300 L250 280 L300 330 L240 395 L160 390 Z" fill="#B91C1C" fill-opacity="0.28" stroke="#B91C1C" stroke-width="2" stroke-dasharray="6 4"/>
+    <path d="M280 330 L520 330 L520 390 L280 390 Z" fill="#B91C1C" fill-opacity="0.18" stroke="#B91C1C" stroke-width="2" stroke-dasharray="6 4"/>
+    <path d="M598 262 L648 290 L650 352 L602 352 Z" fill="#B45309" fill-opacity="0.25" stroke="#B45309" stroke-width="2" stroke-dasharray="6 4"/>
+  </g>
+  <g font-size="13" fill="#0F172A">
+    <rect x="560" y="110" width="210" height="106" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <rect x="576" y="128" width="14" height="14" fill="#B91C1C" fill-opacity="0.4" stroke="#B91C1C"/><text x="598" y="140">Front: severe</text>
+    <rect x="576" y="160" width="14" height="14" fill="#B45309" fill-opacity="0.35" stroke="#B45309"/><text x="598" y="172">Left side: moderate</text>
+    <text x="576" y="200" font-size="11" fill="#475569">Vehicle's left = viewer's right</text>
+  </g>
+  <g transform="translate(400 472) rotate(-4) scale(0.8)" opacity="0.92">
+    <rect x="-230" y="-42" width="460" height="84" rx="8" fill="#F5F3FF" fill-opacity="0.82" stroke="#7C3AED" stroke-width="5"/>
+    <text x="0" y="-4" text-anchor="middle" font-size="27" font-weight="700" fill="#7C3AED" letter-spacing="1">DEMO DOCUMENT — fictional</text>
+    <text x="0" y="26" text-anchor="middle" font-size="16" font-weight="600" fill="#7C3AED">Not a real record. For demonstration only.</text>
+  </g>
+</svg>

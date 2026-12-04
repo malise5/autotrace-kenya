@@ -1,0 +1,188 @@
+{
+  "report_id": "ATK-6HJR-3P7W",
+  "generated_at": "2026-12-04T08:00:00Z",
+  "is_demo": true,
+  "access": "full",
+  "price": null,
+  "vehicle": {
+    "vehicle_id": "veh_grx130_b",
+    "make": "Toyota",
+    "model": "Mark X",
+    "year": 2010,
+    "chassis_number": "GRX130-6000001",
+    "vin": null,
+    "engine_number": "4GR-A177305",
+    "engine_capacity_cc": 2499,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "body_type": "Sedan",
+    "colour": "Silver",
+    "country_of_origin": "JP",
+    "photo": null
+  },
+  "risk": {
+    "level": "insufficient_data",
+    "headline": "Connected sources hold only one dated record, which is not enough to assess this vehicle.",
+    "reasons": [
+      {
+        "code": "insufficient_records",
+        "severity": "info",
+        "section": "overview",
+        "source_record_ids": ["src_6hjr_ke_inspection"],
+        "text": "Only one dated record was found, so no risk level can be given. This does not mean the vehicle is risky or safe."
+      }
+    ],
+    "physical_checks": [
+      {
+        "code": "independent_mechanic_inspection",
+        "text": "Have an independent mechanic inspect the vehicle before you pay."
+      },
+      {
+        "code": "match_engine_number",
+        "text": "Check the engine number on the block matches 4GR-A177305, because two vehicles share this chassis number in connected records."
+      },
+      {
+        "code": "request_import_documents",
+        "text": "Ask the seller for the import documents, auction sheet and any service invoices."
+      }
+    ],
+    "methodology_version": "demo-v1"
+  },
+  "summary": {
+    "mileage_observations": 1,
+    "accidents": 0,
+    "ownership_changes": 0,
+    "service_records": 0,
+    "countries_with_records": 1,
+    "verified_events": 1
+  },
+  "countries": [
+    {
+      "country": "KE",
+      "records": 1,
+      "earliest_event": "2020-10-02",
+      "latest_event": "2020-10-02",
+      "record_types": ["mileage", "import_export"]
+    }
+  ],
+  "journey": [],
+  "mileage": {
+    "readings": [
+      {
+        "id": "mil_6hjr_01",
+        "date": "2020-10-02",
+        "value": 112000,
+        "unit": "km",
+        "value_km": 112000,
+        "country": "KE",
+        "context": "Kenya inspection",
+        "source": {
+          "source_record_id": "src_6hjr_ke_inspection",
+          "provider_id": "demo-ke-inspection",
+          "organization": "DEMO Kenya Inspection Records",
+          "record_date": "2020-10-02",
+          "retrieved_at": "2026-12-04T07:59:51Z",
+          "verification_status": "verified",
+          "evidence_count": 1,
+          "source_reference": "KIR-NRB-201002-0912"
+        }
+      }
+    ],
+    "anomalies": [],
+    "confidence": "low",
+    "confidence_reason": "Only one reading is available."
+  },
+  "accidents": [],
+  "ownership": {
+    "access": "full",
+    "change_count": 0,
+    "events": []
+  },
+  "service": {
+    "records": [],
+    "gaps": []
+  },
+  "import_export": [
+    {
+      "id": "ie_6hjr_ke_inspection",
+      "date": "2020-10-02",
+      "country": "KE",
+      "event": "kenya_inspection",
+      "description": "Kenyan inspection passed.",
+      "documents": [
+        {
+          "id": "doc_6hjr_ke_inspection",
+          "kind": "inspection_report",
+          "title": "Kenya inspection report (2 Oct 2020)",
+          "mime_type": "image/svg+xml",
+          "thumbnail_url": "/demo-evidence/inspection-report-kenya.svg"
+        }
+      ],
+      "source": {
+        "source_record_id": "src_6hjr_ke_inspection",
+        "provider_id": "demo-ke-inspection",
+        "organization": "DEMO Kenya Inspection Records",
+        "record_date": "2020-10-02",
+        "retrieved_at": "2026-12-04T07:59:51Z",
+        "verification_status": "verified",
+        "evidence_count": 1,
+        "source_reference": "KIR-NRB-201002-0912"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "provider_id": "demo-jp-auction",
+      "organization": "DEMO Auction Records Japan",
+      "country": "JP",
+      "kind": "api",
+      "state": "no_records",
+      "records_contributed": 0,
+      "last_retrieved_at": "2026-12-04T07:59:41Z"
+    },
+    {
+      "provider_id": "demo-jp-service",
+      "organization": "DEMO Japan Service Records",
+      "country": "JP",
+      "kind": "api",
+      "state": "no_records",
+      "records_contributed": 0,
+      "last_retrieved_at": "2026-12-04T07:59:43Z"
+    },
+    {
+      "provider_id": "demo-jp-export",
+      "organization": "DEMO Japan Export Certification",
+      "country": "JP",
+      "kind": "file_import",
+      "state": "timed_out",
+      "records_contributed": 0,
+      "last_retrieved_at": null
+    },
+    {
+      "provider_id": "demo-ke-inspection",
+      "organization": "DEMO Kenya Inspection Records",
+      "country": "KE",
+      "kind": "api",
+      "state": "completed",
+      "records_contributed": 1,
+      "last_retrieved_at": "2026-12-04T07:59:51Z"
+    },
+    {
+      "provider_id": "demo-ke-registry",
+      "organization": "DEMO Kenya Vehicle Registry",
+      "country": "KE",
+      "kind": "api",
+      "state": "no_records",
+      "records_contributed": 0,
+      "last_retrieved_at": "2026-12-04T07:59:52Z"
+    }
+  ],
+  "limitations": [
+    "This is a DEMO report. Every vehicle, record, provider and document in it is fictional.",
+    "Records come only from connected (demo) sources. Other organizations may hold records that are not shown here.",
+    "Missing records do not prove that an event never occurred.",
+    "This report is not a physical inspection. Have the vehicle inspected by an independent mechanic before you pay.",
+    "DEMO Japan Export Certification timed out, so export records may be missing.",
+    "You are not charged for this report because there are not enough records to assess the vehicle."
+  ]
+}

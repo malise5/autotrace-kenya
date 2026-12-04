@@ -245,11 +245,12 @@ interface VehicleReport {
     level: "low" | "medium" | "high" | "insufficient_data";
     headline: string;                    // one sentence
     reasons: { code: string; severity: "info" | "warning" | "critical"; text: string; section: SectionKey; source_record_ids: string[] }[];
-    physical_checks: string[];           // "Inspect front chassis rails for repair welds"
+    physical_checks: { code: string; text: string }[];  // { code: "inspect_front_chassis_rails", text: "Inspect front chassis rails for repair welds" }; codes are stable snake_case, unique per report
     methodology_version: string;
   };
   summary: {
-    mileage_observations: number; accidents: number; ownership_changes: number;
+    mileage_observations: number; accidents: number;
+    ownership_changes: number | null;    // null when the source does not share ownership data (unknown, not zero)
     service_records: number; countries_with_records: number; verified_events: number;
   };
   countries: {
@@ -347,11 +348,11 @@ Rules run on verified *and* unverified records, but a reason derived only from u
 | Accident with severity severe, or 2+ moderate accidents | High |
 | One moderate accident, or any minor accidents | Medium |
 | Mileage confidence low (e.g. only one reading, or ambiguous units) | Medium |
-| Service gap > 24 months where readings exist on both sides | Medium (info only if no other medium/high factor) |
+| Service gap > 24 months where readings exist on both sides | Info only — never raises the level (missing records do not prove missing service) |
 | None of the above | Low |
 
 The final level is the highest contribution.
-`physical_checks` are generated from the reasons (e.g. front structural damage → "Inspect the front chassis rails and radiator support for repair welds or replaced panels").
+`physical_checks` are generated from the reasons (e.g. front structural damage → `{ "code": "inspect_front_chassis_rails", "text": "Inspect the front chassis rails and radiator support for repair welds or replaced panels." }`).
 A Low result always shows the line: "Low risk means no concerning records were found in connected sources. It is not a guarantee of condition — have the vehicle physically inspected."
 
 Phase 1 fixtures contain pre-computed `risk` and `mileage.anomalies`; Phase 2 implements these rules in Python and uses the same fixture scenarios as golden test cases.
@@ -676,6 +677,7 @@ Payments in Phase 4 never touch card data directly (hosted checkout / M-Pesa STK
 - **Language.**
   The product launches in English only.
   The API returns stable `code`s next to English text for risk reasons, physical checks and errors, so Swahili can be added later without changing the contract.
+  For example, a physical check is `{ "code": "inspect_front_chassis_rails", "text": "Inspect the front chassis rails and radiator support for repair welds, kinks or replaced panels." }`.
   UI strings are kept in one module per route.
 - **Hosting.**
   Local development and Phase 1 previews run on Docker Compose.

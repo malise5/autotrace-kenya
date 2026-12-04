@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-labelledby="t d" font-family="'IBM Plex Sans', Arial, sans-serif">
+  <title id="t">DEMO DOCUMENT — fictional pre-export inspection report</title>
+  <desc id="d">Illustrated vehicle inspection checklist. Results are not shown on this illustration. Fictional demo content.</desc>
+  <rect width="600" height="800" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="600" height="96" fill="#0F2A4A"/>
+  <text x="40" y="48" font-size="22" font-weight="700" fill="#FFFFFF">DEMO Japan Export Inspection</text>
+  <text x="40" y="74" font-size="13" fill="#CBD5E1">Pre-export roadworthiness inspection · Fictional</text>
+  <g font-size="13" fill="#0F172A">
+    <text x="40" y="134" fill="#475569">Report no.</text><text x="180" y="134">JEI-••••••-••••</text>
+    <text x="40" y="160" fill="#475569">Vehicle</text><text x="180" y="160">Passenger car</text>
+    <text x="40" y="186" fill="#475569">Odometer</text><text x="180" y="186">As recorded</text>
+  </g>
+  <line x1="40" y1="210" x2="560" y2="210" stroke="#CBD5E1"/>
+  <g font-size="14" fill="#0F172A">
+    <text x="40" y="244" font-weight="600">Check</text><text x="470" y="244" font-weight="600">Status</text>
+    <g>
+      <text x="40" y="280">Brakes and handbrake</text><text x="470" y="280" fill="#475569">Checked</text>
+      <line x1="40" y1="294" x2="560" y2="294" stroke="#E2E8F0"/>
+      <text x="40" y="322">Steering and suspension</text><text x="470" y="322" fill="#475569">Checked</text>
+      <line x1="40" y1="336" x2="560" y2="336" stroke="#E2E8F0"/>
+      <text x="40" y="364">Lights and indicators</text><text x="470" y="364" fill="#475569">Checked</text>
+      <line x1="40" y1="378" x2="560" y2="378" stroke="#E2E8F0"/>
+      <text x="40" y="406">Tyres</text><text x="470" y="406" fill="#475569">Checked</text>
+      <line x1="40" y1="420" x2="560" y2="420" stroke="#E2E8F0"/>
+      <text x="40" y="448">Body and chassis</text><text x="470" y="448" fill="#475569">Checked</text>
+      <line x1="40" y1="462" x2="560" y2="462" stroke="#E2E8F0"/>
+      <text x="40" y="490">Emissions</text><text x="470" y="490" fill="#475569">Checked</text>
+      <line x1="40" y1="504" x2="560" y2="504" stroke="#E2E8F0"/>
+    </g>
+  </g>
+  <text x="40" y="548" font-size="14" font-weight="600" fill="#0F172A">Inspector notes</text>
+  <rect x="40" y="562" width="520" height="110" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <g font-size="13" fill="#334155">
+    <text x="54" y="590">Results and any findings for this vehicle are listed</text>
+    <text x="54" y="614">in the AutoTrace report, not on this illustration.</text>
+  </g>
+  <g font-size="12" fill="#64748B">
+    <line x1="40" y1="736" x2="240" y2="736" stroke="#94A3B8"/><text x="40" y="754">Inspector (fictional)</text>
+    <line x1="360" y1="736" x2="560" y2="736" stroke="#94A3B8"/><text x="360" y="754">Date</text>
+  </g>
+  <g transform="translate(300 430) rotate(-18)" opacity="0.88"><rect x="-230" y="-42" width="460" height="84" rx="8" fill="#F5F3FF" fill-opacity="0.82" stroke="#7C3AED" stroke-width="5"/><text x="0" y="-4" text-anchor="middle" font-size="27" font-weight="700" fill="#7C3AED" letter-spacing="1">DEMO DOCUMENT — fictional</text><text x="0" y="26" text-anchor="middle" font-size="16" font-weight="600" fill="#7C3AED">Not a real record. For demonstration only.</text></g>
+</svg>

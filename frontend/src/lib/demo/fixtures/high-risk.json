@@ -1,0 +1,546 @@
+{
+  "report_id": "ATK-7Q4M-2X9D",
+  "generated_at": "2026-12-04T08:00:00Z",
+  "is_demo": true,
+  "access": "full",
+  "price": null,
+  "vehicle": {
+    "vehicle_id": "veh_nze161_7012345",
+    "make": "Toyota",
+    "model": "Fielder",
+    "year": 2017,
+    "chassis_number": "NZE161-7012345",
+    "vin": null,
+    "engine_number": "1NZ-C412873",
+    "engine_capacity_cc": 1496,
+    "fuel_type": "Petrol",
+    "transmission": "CVT",
+    "body_type": "Station wagon",
+    "colour": "Pearl white",
+    "country_of_origin": "JP",
+    "photo": null
+  },
+  "risk": {
+    "level": "high",
+    "headline": "A later odometer reading is 38,000 km lower than an earlier one, and a severe front accident with structural damage is recorded.",
+    "reasons": [
+      {
+        "code": "mileage_decrease",
+        "severity": "critical",
+        "section": "mileage",
+        "source_record_ids": ["src_7q4m_auction", "src_7q4m_ke_inspection"],
+        "text": "Potential odometer inconsistency detected. A historical reading is higher than a later reading: 92,000 km at a Japanese auction (30 Jan 2023), then 54,000 km at a Kenyan inspection (9 Feb 2024)."
+      },
+      {
+        "code": "structural_damage",
+        "severity": "critical",
+        "section": "accidents",
+        "source_record_ids": ["src_7q4m_acc_01"],
+        "text": "A severe front collision on 3 Sep 2022 is recorded with structural damage to the front cross-member and left chassis rail."
+      },
+      {
+        "code": "unverified_record",
+        "severity": "info",
+        "section": "service",
+        "source_record_ids": ["src_7q4m_svc_03"],
+        "text": "One service record (18 Apr 2022) has not been verified with its source yet."
+      },
+      {
+        "code": "provider_unavailable",
+        "severity": "info",
+        "section": "sources",
+        "source_record_ids": [],
+        "text": "DEMO UK Roadworthiness Records did not respond, so any records it holds are not included."
+      }
+    ],
+    "physical_checks": [
+      {
+        "code": "inspect_front_chassis_rails",
+        "text": "Inspect the front chassis rails and radiator support for repair welds, kinks or replaced panels."
+      },
+      {
+        "code": "check_front_panel_gaps_paint",
+        "text": "Check panel gaps and paint finish around the front bumper, bonnet and left front wing."
+      },
+      {
+        "code": "compare_interior_wear_with_odometer",
+        "text": "Compare wear on the pedals, steering wheel and driver's seat with the displayed odometer reading."
+      },
+      {
+        "code": "request_auction_sheet_repair_invoices",
+        "text": "Ask the seller for the Japanese auction sheet and any repair invoices, and compare the mileage they show."
+      },
+      {
+        "code": "check_wheel_alignment_tyre_wear",
+        "text": "Have a mechanic check the wheel alignment and look for uneven tyre wear, which can follow structural repairs."
+      }
+    ],
+    "methodology_version": "demo-v1"
+  },
+  "summary": {
+    "mileage_observations": 5,
+    "accidents": 1,
+    "ownership_changes": 2,
+    "service_records": 3,
+    "countries_with_records": 2,
+    "verified_events": 8
+  },
+  "countries": [
+    {
+      "country": "JP",
+      "records": 6,
+      "earliest_event": "2019-06-12",
+      "latest_event": "2023-03-14",
+      "record_types": ["mileage", "accidents", "service", "import_export"]
+    },
+    {
+      "country": "KE",
+      "records": 3,
+      "earliest_event": "2023-04-27",
+      "latest_event": "2024-02-09",
+      "record_types": ["mileage", "import_export"]
+    }
+  ],
+  "journey": [
+    {
+      "from_country": "JP",
+      "to_country": "KE",
+      "event": "export",
+      "date": "2023-03-14",
+      "source": {
+        "source_record_id": "src_7q4m_export",
+        "provider_id": "demo-jp-export",
+        "organization": "DEMO Japan Export Certification",
+        "record_date": "2023-03-14",
+        "retrieved_at": "2026-12-04T07:59:47Z",
+        "verification_status": "verified",
+        "evidence_count": 1,
+        "source_reference": "JEC-23-031455"
+      }
+    },
+    {
+      "from_country": "JP",
+      "to_country": "KE",
+      "event": "import",
+      "date": "2023-04-27",
+      "source": {
+        "source_record_id": "src_7q4m_arrival",
+        "provider_id": "demo-ke-port",
+        "organization": "DEMO Kenya Port Arrival Records",
+        "record_date": "2023-04-27",
+        "retrieved_at": "2026-12-04T07:59:49Z",
+        "verification_status": "verified",
+        "evidence_count": 0,
+        "source_reference": "MSA-ARR-230427-2219"
+      }
+    }
+  ],
+  "mileage": {
+    "readings": [
+      {
+        "id": "mil_7q4m_01",
+        "date": "2019-06-12",
+        "value": 21400,
+        "unit": "km",
+        "value_km": 21400,
+        "country": "JP",
+        "context": "Service visit, Nagoya",
+        "source": {
+          "source_record_id": "src_7q4m_svc_01",
+          "provider_id": "demo-jp-service",
+          "organization": "DEMO Japan Service Records",
+          "record_date": "2019-06-12",
+          "retrieved_at": "2026-12-04T07:59:43Z",
+          "verification_status": "verified",
+          "evidence_count": 0,
+          "source_reference": "JSR-NGY-190612-0381"
+        }
+      },
+      {
+        "id": "mil_7q4m_02",
+        "date": "2021-05-20",
+        "value": 45000,
+        "unit": "km",
+        "value_km": 45000,
+        "country": "JP",
+        "context": "Service visit, Nagoya",
+        "source": {
+          "source_record_id": "src_7q4m_svc_02",
+          "provider_id": "demo-jp-service",
+          "organization": "DEMO Japan Service Records",
+          "record_date": "2021-05-20",
+          "retrieved_at": "2026-12-04T07:59:43Z",
+          "verification_status": "verified",
+          "evidence_count": 1,
+          "source_reference": "JSR-NGY-210520-1142"
+        }
+      },
+      {
+        "id": "mil_7q4m_03",
+        "date": "2022-04-18",
+        "value": 68000,
+        "unit": "km",
+        "value_km": 68000,
+        "country": "JP",
+        "context": "Service visit, Osaka",
+        "source": {
+          "source_record_id": "src_7q4m_svc_03",
+          "provider_id": "demo-jp-service",
+          "organization": "DEMO Japan Service Records",
+          "record_date": "2022-04-18",
+          "retrieved_at": "2026-12-04T07:59:43Z",
+          "verification_status": "unverified",
+          "evidence_count": 0,
+          "source_reference": "JSR-OSK-220418-0907"
+        }
+      },
+      {
+        "id": "mil_7q4m_04",
+        "date": "2023-01-30",
+        "value": 92000,
+        "unit": "km",
+        "value_km": 92000,
+        "country": "JP",
+        "context": "Auction sheet odometer reading",
+        "source": {
+          "source_record_id": "src_7q4m_auction",
+          "provider_id": "demo-jp-auction",
+          "organization": "DEMO Auction Records Japan",
+          "record_date": "2023-01-30",
+          "retrieved_at": "2026-12-04T07:59:41Z",
+          "verification_status": "verified",
+          "evidence_count": 1,
+          "source_reference": "LOT-41187 / 2023-01-30"
+        }
+      },
+      {
+        "id": "mil_7q4m_05",
+        "date": "2024-02-09",
+        "value": 54000,
+        "unit": "km",
+        "value_km": 54000,
+        "country": "KE",
+        "context": "Kenya inspection at ownership transfer",
+        "source": {
+          "source_record_id": "src_7q4m_ke_inspection",
+          "provider_id": "demo-ke-inspection",
+          "organization": "DEMO Kenya Inspection Records",
+          "record_date": "2024-02-09",
+          "retrieved_at": "2026-12-04T07:59:51Z",
+          "verification_status": "verified",
+          "evidence_count": 0,
+          "source_reference": "KIR-NRB-240209-0456"
+        }
+      }
+    ],
+    "anomalies": [
+      {
+        "id": "anm_7q4m_01",
+        "type": "decrease",
+        "reading_ids": ["mil_7q4m_04", "mil_7q4m_05"],
+        "explanation": "Potential odometer inconsistency detected. A historical reading is higher than a later reading. The Japanese auction sheet recorded 92,000 km on 30 Jan 2023; the Kenyan inspection recorded 54,000 km on 9 Feb 2024, 38,000 km lower."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Five readings from three independent providers, with no unit ambiguity."
+  },
+  "accidents": [
+    {
+      "id": "acc_7q4m_01",
+      "date": "2022-09-03",
+      "country": "JP",
+      "damage_category": "Front collision",
+      "severity": "severe",
+      "zones": [
+        {
+          "zone": "front",
+          "severity": "severe"
+        },
+        {
+          "zone": "left",
+          "severity": "moderate"
+        }
+      ],
+      "structural_damage": true,
+      "airbag_deployed": false,
+      "evidence_kind": "recorded",
+      "description": "Front collision recorded in Japan. Front cross-member and left front chassis rail repaired; left front wing and bumper replaced. Airbags did not deploy.",
+      "documents": [
+        {
+          "id": "doc_7q4m_auction_sheet",
+          "kind": "auction_sheet",
+          "title": "Auction sheet, lot 41187 (30 Jan 2023)",
+          "mime_type": "image/svg+xml",
+          "thumbnail_url": "/demo-evidence/auction-sheet-fielder.svg"
+        },
+        {
+          "id": "doc_7q4m_damage_front",
+          "kind": "photo",
+          "title": "Front damage illustration (3 Sep 2022)",
+          "mime_type": "image/svg+xml",
+          "thumbnail_url": "/demo-evidence/damage-front-fielder.svg"
+        }
+      ],
+      "source": {
+        "source_record_id": "src_7q4m_acc_01",
+        "provider_id": "demo-jp-accident",
+        "organization": "DEMO Japan Accident Records",
+        "record_date": "2022-09-03",
+        "retrieved_at": "2026-12-04T07:59:44Z",
+        "verification_status": "verified",
+        "evidence_count": 2,
+        "source_reference": "JAR-2022-090377"
+      }
+    }
+  ],
+  "ownership": {
+    "access": "counts_only",
+    "change_count": 2,
+    "events": []
+  },
+  "service": {
+    "records": [
+      {
+        "id": "svc_7q4m_01",
+        "date": "2019-06-12",
+        "mileage_km": 21400,
+        "provider_name": "DEMO Garage Nagoya Minato",
+        "country": "JP",
+        "category": "Periodic maintenance",
+        "parts_replaced": ["Engine oil", "Oil filter"],
+        "documents": [],
+        "source": {
+          "source_record_id": "src_7q4m_svc_01",
+          "provider_id": "demo-jp-service",
+          "organization": "DEMO Japan Service Records",
+          "record_date": "2019-06-12",
+          "retrieved_at": "2026-12-04T07:59:43Z",
+          "verification_status": "verified",
+          "evidence_count": 0,
+          "source_reference": "JSR-NGY-190612-0381"
+        }
+      },
+      {
+        "id": "svc_7q4m_02",
+        "date": "2021-05-20",
+        "mileage_km": 45000,
+        "provider_name": "DEMO Garage Nagoya Minato",
+        "country": "JP",
+        "category": "Statutory inspection service",
+        "parts_replaced": ["Engine oil", "Oil filter", "Brake fluid", "Front brake pads"],
+        "documents": [
+          {
+            "id": "doc_7q4m_service_invoice",
+            "kind": "invoice",
+            "title": "Service invoice, 20 May 2021",
+            "mime_type": "image/svg+xml",
+            "thumbnail_url": "/demo-evidence/service-invoice.svg"
+          }
+        ],
+        "source": {
+          "source_record_id": "src_7q4m_svc_02",
+          "provider_id": "demo-jp-service",
+          "organization": "DEMO Japan Service Records",
+          "record_date": "2021-05-20",
+          "retrieved_at": "2026-12-04T07:59:43Z",
+          "verification_status": "verified",
+          "evidence_count": 1,
+          "source_reference": "JSR-NGY-210520-1142"
+        }
+      },
+      {
+        "id": "svc_7q4m_03",
+        "date": "2022-04-18",
+        "mileage_km": 68000,
+        "provider_name": "DEMO Auto Care Osaka",
+        "country": "JP",
+        "category": "Periodic maintenance",
+        "parts_replaced": ["Engine oil", "Oil filter", "Air filter"],
+        "documents": [],
+        "source": {
+          "source_record_id": "src_7q4m_svc_03",
+          "provider_id": "demo-jp-service",
+          "organization": "DEMO Japan Service Records",
+          "record_date": "2022-04-18",
+          "retrieved_at": "2026-12-04T07:59:43Z",
+          "verification_status": "unverified",
+          "evidence_count": 0,
+          "source_reference": "JSR-OSK-220418-0907"
+        }
+      }
+    ],
+    "gaps": []
+  },
+  "import_export": [
+    {
+      "id": "ie_7q4m_auction",
+      "date": "2023-01-30",
+      "country": "JP",
+      "event": "auction",
+      "description": "Sold at a Japanese auction, grade R (repaired), 92,000 km recorded.",
+      "documents": [
+        {
+          "id": "doc_7q4m_auction_sheet",
+          "kind": "auction_sheet",
+          "title": "Auction sheet, lot 41187 (30 Jan 2023)",
+          "mime_type": "image/svg+xml",
+          "thumbnail_url": "/demo-evidence/auction-sheet-fielder.svg"
+        }
+      ],
+      "source": {
+        "source_record_id": "src_7q4m_auction",
+        "provider_id": "demo-jp-auction",
+        "organization": "DEMO Auction Records Japan",
+        "record_date": "2023-01-30",
+        "retrieved_at": "2026-12-04T07:59:41Z",
+        "verification_status": "verified",
+        "evidence_count": 1,
+        "source_reference": "LOT-41187 / 2023-01-30"
+      }
+    },
+    {
+      "id": "ie_7q4m_export",
+      "date": "2023-03-14",
+      "country": "JP",
+      "event": "export_certificate",
+      "description": "Export certificate issued for shipment to Mombasa.",
+      "documents": [
+        {
+          "id": "doc_7q4m_export_certificate",
+          "kind": "certificate",
+          "title": "Export certificate (14 Mar 2023)",
+          "mime_type": "image/svg+xml",
+          "thumbnail_url": "/demo-evidence/export-certificate.svg"
+        }
+      ],
+      "source": {
+        "source_record_id": "src_7q4m_export",
+        "provider_id": "demo-jp-export",
+        "organization": "DEMO Japan Export Certification",
+        "record_date": "2023-03-14",
+        "retrieved_at": "2026-12-04T07:59:47Z",
+        "verification_status": "verified",
+        "evidence_count": 1,
+        "source_reference": "JEC-23-031455"
+      }
+    },
+    {
+      "id": "ie_7q4m_arrival",
+      "date": "2023-04-27",
+      "country": "KE",
+      "event": "arrival",
+      "description": "Arrived at the Port of Mombasa.",
+      "documents": [],
+      "source": {
+        "source_record_id": "src_7q4m_arrival",
+        "provider_id": "demo-ke-port",
+        "organization": "DEMO Kenya Port Arrival Records",
+        "record_date": "2023-04-27",
+        "retrieved_at": "2026-12-04T07:59:49Z",
+        "verification_status": "verified",
+        "evidence_count": 0,
+        "source_reference": "MSA-ARR-230427-2219"
+      }
+    },
+    {
+      "id": "ie_7q4m_registration",
+      "date": "2023-05-10",
+      "country": "KE",
+      "event": "kenya_registration",
+      "description": "First registered in Kenya.",
+      "documents": [],
+      "source": {
+        "source_record_id": "src_7q4m_ke_registration",
+        "provider_id": "demo-ke-registry",
+        "organization": "DEMO Kenya Vehicle Registry",
+        "record_date": "2023-05-10",
+        "retrieved_at": "2026-12-04T07:59:52Z",
+        "verification_status": "verified",
+        "evidence_count": 0,
+        "source_reference": "KRG-2023-0510-7781"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "provider_id": "demo-jp-auction",
+      "organization": "DEMO Auction Records Japan",
+      "country": "JP",
+      "kind": "api",
+      "state": "completed",
+      "records_contributed": 1,
+      "last_retrieved_at": "2026-12-04T07:59:41Z"
+    },
+    {
+      "provider_id": "demo-jp-service",
+      "organization": "DEMO Japan Service Records",
+      "country": "JP",
+      "kind": "api",
+      "state": "completed",
+      "records_contributed": 3,
+      "last_retrieved_at": "2026-12-04T07:59:43Z"
+    },
+    {
+      "provider_id": "demo-jp-accident",
+      "organization": "DEMO Japan Accident Records",
+      "country": "JP",
+      "kind": "api",
+      "state": "completed",
+      "records_contributed": 1,
+      "last_retrieved_at": "2026-12-04T07:59:44Z"
+    },
+    {
+      "provider_id": "demo-jp-export",
+      "organization": "DEMO Japan Export Certification",
+      "country": "JP",
+      "kind": "file_import",
+      "state": "completed",
+      "records_contributed": 1,
+      "last_retrieved_at": "2026-12-04T07:59:47Z"
+    },
+    {
+      "provider_id": "demo-ke-port",
+      "organization": "DEMO Kenya Port Arrival Records",
+      "country": "KE",
+      "kind": "api",
+      "state": "completed",
+      "records_contributed": 1,
+      "last_retrieved_at": "2026-12-04T07:59:49Z"
+    },
+    {
+      "provider_id": "demo-ke-registry",
+      "organization": "DEMO Kenya Vehicle Registry",
+      "country": "KE",
+      "kind": "api",
+      "state": "completed",
+      "records_contributed": 1,
+      "last_retrieved_at": "2026-12-04T07:59:52Z"
+    },
+    {
+      "provider_id": "demo-ke-inspection",
+      "organization": "DEMO Kenya Inspection Records",
+      "country": "KE",
+      "kind": "api",
+      "state": "completed",
+      "records_contributed": 1,
+      "last_retrieved_at": "2026-12-04T07:59:51Z"
+    },
+    {
+      "provider_id": "demo-uk-mot",
+      "organization": "DEMO UK Roadworthiness Records",
+      "country": "GB",
+      "kind": "api",
+      "state": "unavailable",
+      "records_contributed": 0,
+      "last_retrieved_at": null
+    }
+  ],
+  "limitations": [
+    "This is a DEMO report. Every vehicle, record, provider and document in it is fictional.",
+    "Records come only from connected (demo) sources. Other organizations may hold records that are not shown here.",
+    "Missing records do not prove that an event never occurred.",
+    "This report is not a physical inspection. Have the vehicle inspected by an independent mechanic before you pay.",
+    "Ownership details are limited to a count of changes; names and dates of previous owners are not shared.",
+    "DEMO UK Roadworthiness Records was unavailable when this report was generated."
+  ]
+}
