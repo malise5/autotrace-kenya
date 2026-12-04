@@ -1,0 +1,448 @@
+{
+  "report_id": "ATK-5FZQ-1N8S",
+  "generated_at": "2026-12-04T08:00:00Z",
+  "is_demo": true,
+  "access": "full",
+  "price": null,
+  "vehicle": {
+    "vehicle_id": "veh_grx130_a",
+    "make": "Toyota",
+    "model": "Mark X",
+    "year": 2012,
+    "chassis_number": "GRX130-6000001",
+    "vin": null,
+    "engine_number": "4GR-B208712",
+    "engine_capacity_cc": 2499,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "body_type": "Sedan",
+    "colour": "Black",
+    "country_of_origin": "JP",
+    "photo": null
+  },
+  "risk": {
+    "level": "low",
+    "headline": "Mileage readings increase consistently and no accidents are recorded in connected sources.",
+    "reasons": [
+      {
+        "code": "no_accidents_found",
+        "severity": "info",
+        "section": "accidents",
+        "source_record_ids": [],
+        "text": "No accident records were found in connected sources."
+      },
+      {
+        "code": "mileage_confidence_medium",
+        "severity": "info",
+        "section": "mileage",
+        "source_record_ids": ["src_5fzq_svc_01", "src_5fzq_svc_02", "src_5fzq_auction"],
+        "text": "Three increasing odometer readings are recorded; there are no readings since the car arrived in Kenya."
+      }
+    ],
+    "physical_checks": [
+      {
+        "code": "check_odometer_above_last_reading",
+        "text": "Check that the odometer reads more than 70,400 km, the last recorded reading (February 2019)."
+      },
+      {
+        "code": "request_service_records",
+        "text": "Ask the seller for service records since 2019; none are held by connected sources."
+      },
+      {
+        "code": "match_engine_number",
+        "text": "Check the engine number on the block matches 4GR-B208712, because two vehicles share this chassis number in connected records."
+      },
+      {
+        "code": "test_drive_timing_chain",
+        "text": "Test-drive the car and listen for timing-chain rattle on a cold start."
+      }
+    ],
+    "methodology_version": "demo-v1"
+  },
+  "summary": {
+    "mileage_observations": 3,
+    "accidents": 0,
+    "ownership_changes": 1,
+    "service_records": 2,
+    "countries_with_records": 2,
+    "verified_events": 7
+  },
+  "countries": [
+    {
+      "country": "JP",
+      "records": 4,
+      "earliest_event": "2017-05-16",
+      "latest_event": "2019-03-05",
+      "record_types": ["mileage", "service", "import_export"]
+    },
+    {
+      "country": "KE",
+      "records": 3,
+      "earliest_event": "2019-04-18",
+      "latest_event": "2019-05-03",
+      "record_types": ["ownership", "import_export"]
+    }
+  ],
+  "journey": [
+    {
+      "from_country": "JP",
+      "to_country": "KE",
+      "event": "export",
+      "date": "2019-03-05",
+      "source": {
+        "source_record_id": "src_5fzq_export",
+        "provider_id": "demo-jp-export",
+        "organization": "DEMO Japan Export Certification",
+        "record_date": "2019-03-05",
+        "retrieved_at": "2026-12-04T07:59:47Z",
+        "verification_status": "verified",
+        "evidence_count": 1,
+        "source_reference": "JEC-19-030562"
+      }
+    },
+    {
+      "from_country": "JP",
+      "to_country": "KE",
+      "event": "import",
+      "date": "2019-04-18",
+      "source": {
+        "source_record_id": "src_5fzq_arrival",
+        "provider_id": "demo-ke-port",
+        "organization": "DEMO Kenya Port Arrival Records",
+        "record_date": "2019-04-18",
+        "retrieved_at": "2026-12-04T07:59:49Z",
+        "verification_status": "verified",
+        "evidence_count": 0,
+        "source_reference": "MSA-ARR-190418-0655"
+      }
+    }
+  ],
+  "mileage": {
+    "readings": [
+      {
+        "id": "mil_5fzq_01",
+        "date": "2017-05-16",
+        "value": 52100,
+        "unit": "km",
+        "value_km": 52100,
+        "country": "JP",
+        "context": "Service visit, Tokyo",
+        "source": {
+          "source_record_id": "src_5fzq_svc_01",
+          "provider_id": "demo-jp-service",
+          "organization": "DEMO Japan Service Records",
+          "record_date": "2017-05-16",
+          "retrieved_at": "2026-12-04T07:59:43Z",
+          "verification_status": "verified",
+          "evidence_count": 0,
+          "source_reference": "JSR-TKY-170516-0721"
+        }
+      },
+      {
+        "id": "mil_5fzq_02",
+        "date": "2018-11-20",
+        "value": 66800,
+        "unit": "km",
+        "value_km": 66800,
+        "country": "JP",
+        "context": "Service visit, Tokyo",
+        "source": {
+          "source_record_id": "src_5fzq_svc_02",
+          "provider_id": "demo-jp-service",
+          "organization": "DEMO Japan Service Records",
+          "record_date": "2018-11-20",
+          "retrieved_at": "2026-12-04T07:59:43Z",
+          "verification_status": "verified",
+          "evidence_count": 1,
+          "source_reference": "JSR-TKY-181120-1350"
+        }
+      },
+      {
+        "id": "mil_5fzq_03",
+        "date": "2019-02-13",
+        "value": 70400,
+        "unit": "km",
+        "value_km": 70400,
+        "country": "JP",
+        "context": "Auction sheet odometer reading",
+        "source": {
+          "source_record_id": "src_5fzq_auction",
+          "provider_id": "demo-jp-auction",
+          "organization": "DEMO Auction Records Japan",
+          "record_date": "2019-02-13",
+          "retrieved_at": "2026-12-04T07:59:41Z",
+          "verification_status": "verified",
+          "evidence_count": 1,
+          "source_reference": "LOT-77302 / 2019-02-13"
+        }
+      }
+    ],
+    "anomalies": [],
+    "confidence": "medium",
+    "confidence_reason": "Three readings from two providers; four or more are needed for high confidence."
+  },
+  "accidents": [],
+  "ownership": {
+    "access": "full",
+    "change_count": 1,
+    "events": [
+      {
+        "id": "own_5fzq_01",
+        "date": "2019-05-03",
+        "country": "KE",
+        "event": "import_registration",
+        "source": {
+          "source_record_id": "src_5fzq_ke_registration",
+          "provider_id": "demo-ke-registry",
+          "organization": "DEMO Kenya Vehicle Registry",
+          "record_date": "2019-05-03",
+          "retrieved_at": "2026-12-04T07:59:52Z",
+          "verification_status": "verified",
+          "evidence_count": 0,
+          "source_reference": "KRG-2019-0503-6620"
+        }
+      }
+    ]
+  },
+  "service": {
+    "records": [
+      {
+        "id": "svc_5fzq_01",
+        "date": "2017-05-16",
+        "mileage_km": 52100,
+        "provider_name": "DEMO Garage Tokyo Koto",
+        "country": "JP",
+        "category": "Periodic maintenance",
+        "parts_replaced": ["Engine oil", "Oil filter"],
+        "documents": [],
+        "source": {
+          "source_record_id": "src_5fzq_svc_01",
+          "provider_id": "demo-jp-service",
+          "organization": "DEMO Japan Service Records",
+          "record_date": "2017-05-16",
+          "retrieved_at": "2026-12-04T07:59:43Z",
+          "verification_status": "verified",
+          "evidence_count": 0,
+          "source_reference": "JSR-TKY-170516-0721"
+        }
+      },
+      {
+        "id": "svc_5fzq_02",
+        "date": "2018-11-20",
+        "mileage_km": 66800,
+        "provider_name": "DEMO Garage Tokyo Koto",
+        "country": "JP",
+        "category": "Statutory inspection service",
+        "parts_replaced": ["Engine oil", "Oil filter", "Spark plugs", "Brake fluid"],
+        "documents": [
+          {
+            "id": "doc_5fzq_invoice_2018",
+            "kind": "invoice",
+            "title": "Service invoice, 20 Nov 2018",
+            "mime_type": "image/svg+xml",
+            "thumbnail_url": "/demo-evidence/service-invoice.svg"
+          }
+        ],
+        "source": {
+          "source_record_id": "src_5fzq_svc_02",
+          "provider_id": "demo-jp-service",
+          "organization": "DEMO Japan Service Records",
+          "record_date": "2018-11-20",
+          "retrieved_at": "2026-12-04T07:59:43Z",
+          "verification_status": "verified",
+          "evidence_count": 1,
+          "source_reference": "JSR-TKY-181120-1350"
+        }
+      }
+    ],
+    "gaps": []
+  },
+  "import_export": [
+    {
+      "id": "ie_5fzq_auction",
+      "date": "2019-02-13",
+      "country": "JP",
+      "event": "auction",
+      "description": "Sold at a Japanese auction, grade 4, 70,400 km recorded.",
+      "documents": [
+        {
+          "id": "doc_5fzq_auction_sheet",
+          "kind": "auction_sheet",
+          "title": "Auction sheet, lot 77302 (13 Feb 2019)",
+          "mime_type": "image/svg+xml",
+          "thumbnail_url": "/demo-evidence/auction-sheet-markx.svg"
+        }
+      ],
+      "source": {
+        "source_record_id": "src_5fzq_auction",
+        "provider_id": "demo-jp-auction",
+        "organization": "DEMO Auction Records Japan",
+        "record_date": "2019-02-13",
+        "retrieved_at": "2026-12-04T07:59:41Z",
+        "verification_status": "verified",
+        "evidence_count": 1,
+        "source_reference": "LOT-77302 / 2019-02-13"
+      }
+    },
+    {
+      "id": "ie_5fzq_export",
+      "date": "2019-03-05",
+      "country": "JP",
+      "event": "export_certificate",
+      "description": "Export certificate issued for shipment to Mombasa.",
+      "documents": [
+        {
+          "id": "doc_5fzq_export_certificate",
+          "kind": "certificate",
+          "title": "Export certificate (5 Mar 2019)",
+          "mime_type": "image/svg+xml",
+          "thumbnail_url": "/demo-evidence/export-certificate.svg"
+        }
+      ],
+      "source": {
+        "source_record_id": "src_5fzq_export",
+        "provider_id": "demo-jp-export",
+        "organization": "DEMO Japan Export Certification",
+        "record_date": "2019-03-05",
+        "retrieved_at": "2026-12-04T07:59:47Z",
+        "verification_status": "verified",
+        "evidence_count": 1,
+        "source_reference": "JEC-19-030562"
+      }
+    },
+    {
+      "id": "ie_5fzq_arrival",
+      "date": "2019-04-18",
+      "country": "KE",
+      "event": "arrival",
+      "description": "Arrived at the Port of Mombasa.",
+      "documents": [],
+      "source": {
+        "source_record_id": "src_5fzq_arrival",
+        "provider_id": "demo-ke-port",
+        "organization": "DEMO Kenya Port Arrival Records",
+        "record_date": "2019-04-18",
+        "retrieved_at": "2026-12-04T07:59:49Z",
+        "verification_status": "verified",
+        "evidence_count": 0,
+        "source_reference": "MSA-ARR-190418-0655"
+      }
+    },
+    {
+      "id": "ie_5fzq_ke_inspection",
+      "date": "2019-04-24",
+      "country": "KE",
+      "event": "kenya_inspection",
+      "description": "Kenyan import inspection passed with no defects noted.",
+      "documents": [
+        {
+          "id": "doc_5fzq_ke_inspection",
+          "kind": "inspection_report",
+          "title": "Kenya inspection report (24 Apr 2019)",
+          "mime_type": "image/svg+xml",
+          "thumbnail_url": "/demo-evidence/inspection-report-kenya.svg"
+        }
+      ],
+      "source": {
+        "source_record_id": "src_5fzq_ke_inspection",
+        "provider_id": "demo-ke-inspection",
+        "organization": "DEMO Kenya Inspection Records",
+        "record_date": "2019-04-24",
+        "retrieved_at": "2026-12-04T07:59:51Z",
+        "verification_status": "verified",
+        "evidence_count": 1,
+        "source_reference": "KIR-MSA-190424-0187"
+      }
+    },
+    {
+      "id": "ie_5fzq_registration",
+      "date": "2019-05-03",
+      "country": "KE",
+      "event": "kenya_registration",
+      "description": "First registered in Kenya.",
+      "documents": [],
+      "source": {
+        "source_record_id": "src_5fzq_ke_registration",
+        "provider_id": "demo-ke-registry",
+        "organization": "DEMO Kenya Vehicle Registry",
+        "record_date": "2019-05-03",
+        "retrieved_at": "2026-12-04T07:59:52Z",
+        "verification_status": "verified",
+        "evidence_count": 0,
+        "source_reference": "KRG-2019-0503-6620"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "provider_id": "demo-jp-service",
+      "organization": "DEMO Japan Service Records",
+      "country": "JP",
+      "kind": "api",
+      "state": "completed",
+      "records_contributed": 2,
+      "last_retrieved_at": "2026-12-04T07:59:43Z"
+    },
+    {
+      "provider_id": "demo-jp-auction",
+      "organization": "DEMO Auction Records Japan",
+      "country": "JP",
+      "kind": "api",
+      "state": "completed",
+      "records_contributed": 1,
+      "last_retrieved_at": "2026-12-04T07:59:41Z"
+    },
+    {
+      "provider_id": "demo-jp-export",
+      "organization": "DEMO Japan Export Certification",
+      "country": "JP",
+      "kind": "file_import",
+      "state": "completed",
+      "records_contributed": 1,
+      "last_retrieved_at": "2026-12-04T07:59:47Z"
+    },
+    {
+      "provider_id": "demo-ke-port",
+      "organization": "DEMO Kenya Port Arrival Records",
+      "country": "KE",
+      "kind": "api",
+      "state": "completed",
+      "records_contributed": 1,
+      "last_retrieved_at": "2026-12-04T07:59:49Z"
+    },
+    {
+      "provider_id": "demo-ke-inspection",
+      "organization": "DEMO Kenya Inspection Records",
+      "country": "KE",
+      "kind": "api",
+      "state": "completed",
+      "records_contributed": 1,
+      "last_retrieved_at": "2026-12-04T07:59:51Z"
+    },
+    {
+      "provider_id": "demo-ke-registry",
+      "organization": "DEMO Kenya Vehicle Registry",
+      "country": "KE",
+      "kind": "api",
+      "state": "completed",
+      "records_contributed": 1,
+      "last_retrieved_at": "2026-12-04T07:59:52Z"
+    },
+    {
+      "provider_id": "demo-ke-service",
+      "organization": "DEMO Kenya Service Records",
+      "country": "KE",
+      "kind": "manual",
+      "state": "no_records",
+      "records_contributed": 0,
+      "last_retrieved_at": "2026-12-04T07:59:54Z"
+    }
+  ],
+  "limitations": [
+    "This is a DEMO report. Every vehicle, record, provider and document in it is fictional.",
+    "Records come only from connected (demo) sources. Other organizations may hold records that are not shown here.",
+    "Missing records do not prove that an event never occurred.",
+    "This report is not a physical inspection. Have the vehicle inspected by an independent mechanic before you pay.",
+    "Two vehicles in connected records share this chassis number; this report covers the vehicle you confirmed."
+  ]
+}

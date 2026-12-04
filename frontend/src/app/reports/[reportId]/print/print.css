@@ -1,0 +1,152 @@
+/*
+ * Printable report. Every rule is scoped to `.print-root` (or the `report` named page), so these
+ * styles never touch another page even if the stylesheet stays loaded after navigation.
+ * Report-specific page furniture (running footer, demo label) is emitted inline by page.tsx.
+ */
+
+@page report {
+  size: A4;
+  margin: 16mm 14mm;
+}
+
+.print-root {
+  background: #f5f7fa;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* On screen: an A4-width sheet, so the reader sees roughly what will print. */
+.print-sheet {
+  max-width: 210mm;
+  margin: 24px auto 48px;
+  padding: 16mm 14mm;
+  background: #fff;
+  border: 1px solid #e3e8ef;
+  border-radius: 4px;
+}
+
+.print-watermark {
+  display: none;
+}
+
+@media screen and (max-width: 640px) {
+  .print-sheet {
+    margin: 0;
+    padding: 20px 16px;
+    border: 0;
+    border-radius: 0;
+  }
+}
+
+@media print {
+  /* Rem-based sizes shrink to document scale; screen sizes stay untouched. */
+  html:has(.print-root) {
+    font-size: 12.5px;
+  }
+
+  /*
+   * The named page goes on <body>, not on .print-root: a sibling after it with another page name
+   * (toaster, route announcer) would force a trailing blank sheet.
+   */
+  body:has(.print-root) {
+    page: report;
+    display: block;
+    min-height: 0;
+    background: #fff;
+  }
+
+  .print-root {
+    background: #fff;
+  }
+
+  /* Block flow, not flex: Chromium honours break avoidance between block siblings only. */
+  .print-root .print-report,
+  .print-root .print-section {
+    display: block;
+  }
+
+  .print-root .print-report > * + * {
+    margin-top: 1.5rem;
+  }
+
+  .print-root .print-section > * + * {
+    margin-top: 0.75rem;
+  }
+
+  .print-toolbar {
+    display: none !important;
+  }
+
+  .print-sheet {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+  }
+
+  .print-root * {
+    box-shadow: none !important;
+  }
+
+  .print-root .print-scroll {
+    overflow: visible;
+  }
+
+  .print-root .print-card,
+  .print-root .print-row,
+  .print-root figure,
+  .print-root article,
+  .print-root li {
+    break-inside: avoid;
+  }
+
+  /*
+   * Headings never end a sheet. `break-after: avoid` alone is not reliable in Chromium, so the
+   * heading also reserves room for the start of what follows: an invisible block 32mm tall that
+   * takes no layout space but must fit on the same sheet as the unsplittable heading.
+   */
+  .print-root .print-keep-with-next {
+    display: block;
+    break-inside: avoid;
+    break-after: avoid;
+  }
+
+  .print-root .print-keep-with-next::after {
+    content: "";
+    display: block;
+    height: 32mm;
+    margin-bottom: -32mm;
+  }
+
+  /* Inside a card that never splits, the reservation would only push the whole card along. */
+  .print-root .print-card .print-keep-with-next::after {
+    content: none;
+  }
+
+  .print-root .print-new-page {
+    break-before: page;
+  }
+
+  .print-root a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.85em;
+    color: #475569;
+  }
+
+  /* Repeated on every sheet: fixed elements print once per page. */
+  .print-root .print-watermark {
+    display: block;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    z-index: 0;
+    transform: translate(-50%, -50%) rotate(-35deg);
+    font-size: 150px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    color: #7c3aed;
+    opacity: 0.05;
+    pointer-events: none;
+  }
+}

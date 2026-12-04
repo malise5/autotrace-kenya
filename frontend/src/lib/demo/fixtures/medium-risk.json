@@ -1,0 +1,583 @@
+{
+  "report_id": "ATK-9VHN-4T6R",
+  "generated_at": "2026-12-04T08:00:00Z",
+  "is_demo": true,
+  "access": "full",
+  "price": null,
+  "vehicle": {
+    "vehicle_id": "veh_zzzdem12345678901",
+    "make": "Mazda",
+    "model": "2",
+    "year": 2016,
+    "chassis_number": "ZZZDEM12345678901",
+    "vin": "ZZZDEM12345678901",
+    "engine_number": null,
+    "engine_capacity_cc": 1496,
+    "fuel_type": "Petrol",
+    "transmission": "Manual",
+    "body_type": "Hatchback",
+    "colour": "Red",
+    "country_of_origin": "GB",
+    "photo": null
+  },
+  "risk": {
+    "level": "medium",
+    "headline": "A minor rear repair was found at inspection, and there is a 26-month gap in service records.",
+    "reasons": [
+      {
+        "code": "minor_accident",
+        "severity": "warning",
+        "section": "accidents",
+        "source_record_ids": ["src_9vhn_ke_inspection"],
+        "text": "The Kenyan import inspection found a minor rear bodywork repair (16 Aug 2021)."
+      },
+      {
+        "code": "service_gap",
+        "severity": "info",
+        "section": "service",
+        "source_record_ids": ["src_9vhn_svc_03", "src_9vhn_svc_04"],
+        "text": "No service records between 2 Mar 2019 and 11 May 2021 (26 months), although mileage rose by 10,764 mi (17,323 km)."
+      },
+      {
+        "code": "single_provider_mileage",
+        "severity": "info",
+        "section": "mileage",
+        "source_record_ids": [
+          "src_9vhn_svc_01",
+          "src_9vhn_svc_02",
+          "src_9vhn_svc_03",
+          "src_9vhn_svc_04"
+        ],
+        "text": "All four mileage readings come from one provider and were recorded in miles; they have been converted to kilometres."
+      },
+      {
+        "code": "unverified_record",
+        "severity": "info",
+        "section": "import_export",
+        "source_record_ids": ["src_9vhn_shipment"],
+        "text": "The shipment record (2 Jul 2021) is still pending review with its source."
+      }
+    ],
+    "physical_checks": [
+      {
+        "code": "confirm_odometer_unit",
+        "text": "The odometer may read in miles: 38,214 mi is about 61,499 km. Check which unit the display uses."
+      },
+      {
+        "code": "inspect_rear_repair_work",
+        "text": "Inspect the rear bumper, boot floor and rear panel gaps for repair work and uneven paint."
+      },
+      {
+        "code": "inspect_spare_wheel_well",
+        "text": "Lift the boot carpet and check the spare-wheel well for creases, welds or rust."
+      },
+      {
+        "code": "request_service_invoices",
+        "text": "Ask the seller for any service invoices from March 2019 to May 2021."
+      }
+    ],
+    "methodology_version": "demo-v1"
+  },
+  "summary": {
+    "mileage_observations": 4,
+    "accidents": 1,
+    "ownership_changes": 2,
+    "service_records": 4,
+    "countries_with_records": 2,
+    "verified_events": 10
+  },
+  "countries": [
+    {
+      "country": "GB",
+      "records": 8,
+      "earliest_event": "2016-03-18",
+      "latest_event": "2021-07-02",
+      "record_types": ["mileage", "ownership", "service", "import_export"]
+    },
+    {
+      "country": "KE",
+      "records": 3,
+      "earliest_event": "2021-08-10",
+      "latest_event": "2021-08-27",
+      "record_types": ["accidents", "ownership", "import_export"]
+    }
+  ],
+  "journey": [
+    {
+      "from_country": "GB",
+      "to_country": "KE",
+      "event": "export",
+      "date": "2021-06-21",
+      "source": {
+        "source_record_id": "src_9vhn_dereg",
+        "provider_id": "demo-uk-registry",
+        "organization": "DEMO UK Registration Records",
+        "record_date": "2021-06-21",
+        "retrieved_at": "2026-12-04T07:59:39Z",
+        "verification_status": "verified",
+        "evidence_count": 0,
+        "source_reference": "UKR-21-0621-63390"
+      }
+    },
+    {
+      "from_country": "GB",
+      "to_country": "KE",
+      "event": "import",
+      "date": "2021-08-10",
+      "source": {
+        "source_record_id": "src_9vhn_arrival",
+        "provider_id": "demo-ke-port",
+        "organization": "DEMO Kenya Port Arrival Records",
+        "record_date": "2021-08-10",
+        "retrieved_at": "2026-12-04T07:59:49Z",
+        "verification_status": "verified",
+        "evidence_count": 0,
+        "source_reference": "MSA-ARR-210810-0871"
+      }
+    }
+  ],
+  "mileage": {
+    "readings": [
+      {
+        "id": "mil_9vhn_01",
+        "date": "2017-03-01",
+        "value": 9800,
+        "unit": "mi",
+        "value_km": 15772,
+        "country": "GB",
+        "context": "Service visit, Leeds (odometer in miles)",
+        "source": {
+          "source_record_id": "src_9vhn_svc_01",
+          "provider_id": "demo-uk-service",
+          "organization": "DEMO UK Service Records",
+          "record_date": "2017-03-01",
+          "retrieved_at": "2026-12-04T07:59:42Z",
+          "verification_status": "verified",
+          "evidence_count": 0,
+          "source_reference": "USR-LDS-170301-1194"
+        }
+      },
+      {
+        "id": "mil_9vhn_02",
+        "date": "2018-03-05",
+        "value": 18900,
+        "unit": "mi",
+        "value_km": 30417,
+        "country": "GB",
+        "context": "Service visit, Leeds (odometer in miles)",
+        "source": {
+          "source_record_id": "src_9vhn_svc_02",
+          "provider_id": "demo-uk-service",
+          "organization": "DEMO UK Service Records",
+          "record_date": "2018-03-05",
+          "retrieved_at": "2026-12-04T07:59:42Z",
+          "verification_status": "verified",
+          "evidence_count": 0,
+          "source_reference": "USR-LDS-180305-1660"
+        }
+      },
+      {
+        "id": "mil_9vhn_03",
+        "date": "2019-03-02",
+        "value": 27450,
+        "unit": "mi",
+        "value_km": 44176,
+        "country": "GB",
+        "context": "Service visit, York (odometer in miles)",
+        "source": {
+          "source_record_id": "src_9vhn_svc_03",
+          "provider_id": "demo-uk-service",
+          "organization": "DEMO UK Service Records",
+          "record_date": "2019-03-02",
+          "retrieved_at": "2026-12-04T07:59:42Z",
+          "verification_status": "verified",
+          "evidence_count": 0,
+          "source_reference": "USR-YRK-190302-0402"
+        }
+      },
+      {
+        "id": "mil_9vhn_04",
+        "date": "2021-05-11",
+        "value": 38214,
+        "unit": "mi",
+        "value_km": 61499,
+        "country": "GB",
+        "context": "Service visit, York (odometer in miles)",
+        "source": {
+          "source_record_id": "src_9vhn_svc_04",
+          "provider_id": "demo-uk-service",
+          "organization": "DEMO UK Service Records",
+          "record_date": "2021-05-11",
+          "retrieved_at": "2026-12-04T07:59:42Z",
+          "verification_status": "verified",
+          "evidence_count": 1,
+          "source_reference": "USR-YRK-210511-0938"
+        }
+      }
+    ],
+    "anomalies": [],
+    "confidence": "medium",
+    "confidence_reason": "Four readings, but all come from a single provider (DEMO UK Service Records)."
+  },
+  "accidents": [
+    {
+      "id": "acc_9vhn_01",
+      "date": "2021-08-16",
+      "country": "KE",
+      "damage_category": "Rear bodywork repair",
+      "severity": "minor",
+      "zones": [
+        {
+          "zone": "rear",
+          "severity": "minor"
+        }
+      ],
+      "structural_damage": false,
+      "airbag_deployed": null,
+      "evidence_kind": "physical_inspection",
+      "description": "The Kenyan import inspection noted a resprayed rear bumper and a slightly misaligned boot lid. No accident record or date of the repair was found.",
+      "documents": [
+        {
+          "id": "doc_9vhn_ke_inspection",
+          "kind": "inspection_report",
+          "title": "Kenya inspection report (16 Aug 2021)",
+          "mime_type": "image/svg+xml",
+          "thumbnail_url": "/demo-evidence/inspection-report-kenya.svg"
+        }
+      ],
+      "source": {
+        "source_record_id": "src_9vhn_ke_inspection",
+        "provider_id": "demo-ke-inspection",
+        "organization": "DEMO Kenya Inspection Records",
+        "record_date": "2021-08-16",
+        "retrieved_at": "2026-12-04T07:59:51Z",
+        "verification_status": "verified",
+        "evidence_count": 1,
+        "source_reference": "KIR-MSA-210816-0333"
+      }
+    }
+  ],
+  "ownership": {
+    "access": "full",
+    "change_count": 2,
+    "events": [
+      {
+        "id": "own_9vhn_01",
+        "date": "2016-03-18",
+        "country": "GB",
+        "event": "first_registration",
+        "source": {
+          "source_record_id": "src_9vhn_first_reg",
+          "provider_id": "demo-uk-registry",
+          "organization": "DEMO UK Registration Records",
+          "record_date": "2016-03-18",
+          "retrieved_at": "2026-12-04T07:59:39Z",
+          "verification_status": "verified",
+          "evidence_count": 0,
+          "source_reference": "UKR-16-0318-88213"
+        }
+      },
+      {
+        "id": "own_9vhn_02",
+        "date": "2018-09-24",
+        "country": "GB",
+        "event": "transfer",
+        "source": {
+          "source_record_id": "src_9vhn_transfer",
+          "provider_id": "demo-uk-registry",
+          "organization": "DEMO UK Registration Records",
+          "record_date": "2018-09-24",
+          "retrieved_at": "2026-12-04T07:59:39Z",
+          "verification_status": "verified",
+          "evidence_count": 0,
+          "source_reference": "UKR-18-0924-40127"
+        }
+      },
+      {
+        "id": "own_9vhn_03",
+        "date": "2021-06-21",
+        "country": "GB",
+        "event": "export_deregistration",
+        "source": {
+          "source_record_id": "src_9vhn_dereg",
+          "provider_id": "demo-uk-registry",
+          "organization": "DEMO UK Registration Records",
+          "record_date": "2021-06-21",
+          "retrieved_at": "2026-12-04T07:59:39Z",
+          "verification_status": "verified",
+          "evidence_count": 0,
+          "source_reference": "UKR-21-0621-63390"
+        }
+      },
+      {
+        "id": "own_9vhn_04",
+        "date": "2021-08-27",
+        "country": "KE",
+        "event": "import_registration",
+        "source": {
+          "source_record_id": "src_9vhn_ke_registration",
+          "provider_id": "demo-ke-registry",
+          "organization": "DEMO Kenya Vehicle Registry",
+          "record_date": "2021-08-27",
+          "retrieved_at": "2026-12-04T07:59:52Z",
+          "verification_status": "verified",
+          "evidence_count": 0,
+          "source_reference": "KRG-2021-0827-1452"
+        }
+      }
+    ]
+  },
+  "service": {
+    "records": [
+      {
+        "id": "svc_9vhn_01",
+        "date": "2017-03-01",
+        "mileage_km": 15772,
+        "provider_name": "DEMO Garage Leeds Central",
+        "country": "GB",
+        "category": "Annual service",
+        "parts_replaced": ["Engine oil", "Oil filter"],
+        "documents": [],
+        "source": {
+          "source_record_id": "src_9vhn_svc_01",
+          "provider_id": "demo-uk-service",
+          "organization": "DEMO UK Service Records",
+          "record_date": "2017-03-01",
+          "retrieved_at": "2026-12-04T07:59:42Z",
+          "verification_status": "verified",
+          "evidence_count": 0,
+          "source_reference": "USR-LDS-170301-1194"
+        }
+      },
+      {
+        "id": "svc_9vhn_02",
+        "date": "2018-03-05",
+        "mileage_km": 30417,
+        "provider_name": "DEMO Garage Leeds Central",
+        "country": "GB",
+        "category": "Annual service",
+        "parts_replaced": ["Engine oil", "Oil filter", "Pollen filter"],
+        "documents": [],
+        "source": {
+          "source_record_id": "src_9vhn_svc_02",
+          "provider_id": "demo-uk-service",
+          "organization": "DEMO UK Service Records",
+          "record_date": "2018-03-05",
+          "retrieved_at": "2026-12-04T07:59:42Z",
+          "verification_status": "verified",
+          "evidence_count": 0,
+          "source_reference": "USR-LDS-180305-1660"
+        }
+      },
+      {
+        "id": "svc_9vhn_03",
+        "date": "2019-03-02",
+        "mileage_km": 44176,
+        "provider_name": "DEMO Motors York",
+        "country": "GB",
+        "category": "Major service",
+        "parts_replaced": ["Engine oil", "Oil filter", "Spark plugs", "Air filter"],
+        "documents": [],
+        "source": {
+          "source_record_id": "src_9vhn_svc_03",
+          "provider_id": "demo-uk-service",
+          "organization": "DEMO UK Service Records",
+          "record_date": "2019-03-02",
+          "retrieved_at": "2026-12-04T07:59:42Z",
+          "verification_status": "verified",
+          "evidence_count": 0,
+          "source_reference": "USR-YRK-190302-0402"
+        }
+      },
+      {
+        "id": "svc_9vhn_04",
+        "date": "2021-05-11",
+        "mileage_km": 61499,
+        "provider_name": "DEMO Motors York",
+        "country": "GB",
+        "category": "Annual service",
+        "parts_replaced": ["Engine oil", "Oil filter", "Rear brake pads"],
+        "documents": [
+          {
+            "id": "doc_9vhn_invoice_2021",
+            "kind": "invoice",
+            "title": "Service invoice, 11 May 2021",
+            "mime_type": "image/svg+xml",
+            "thumbnail_url": "/demo-evidence/service-invoice.svg"
+          }
+        ],
+        "source": {
+          "source_record_id": "src_9vhn_svc_04",
+          "provider_id": "demo-uk-service",
+          "organization": "DEMO UK Service Records",
+          "record_date": "2021-05-11",
+          "retrieved_at": "2026-12-04T07:59:42Z",
+          "verification_status": "verified",
+          "evidence_count": 1,
+          "source_reference": "USR-YRK-210511-0938"
+        }
+      }
+    ],
+    "gaps": [
+      {
+        "from": "2019-03-02",
+        "to": "2021-05-11",
+        "months": 26
+      }
+    ]
+  },
+  "import_export": [
+    {
+      "id": "ie_9vhn_shipment",
+      "date": "2021-07-02",
+      "country": "GB",
+      "event": "shipment",
+      "description": "Shipped from Southampton to Mombasa.",
+      "documents": [],
+      "source": {
+        "source_record_id": "src_9vhn_shipment",
+        "provider_id": "demo-uk-export",
+        "organization": "DEMO UK Export Records",
+        "record_date": "2021-07-02",
+        "retrieved_at": "2026-12-04T07:59:45Z",
+        "verification_status": "pending_review",
+        "evidence_count": 0,
+        "source_reference": "UKX-210702-SOU-118"
+      }
+    },
+    {
+      "id": "ie_9vhn_arrival",
+      "date": "2021-08-10",
+      "country": "KE",
+      "event": "arrival",
+      "description": "Arrived at the Port of Mombasa.",
+      "documents": [],
+      "source": {
+        "source_record_id": "src_9vhn_arrival",
+        "provider_id": "demo-ke-port",
+        "organization": "DEMO Kenya Port Arrival Records",
+        "record_date": "2021-08-10",
+        "retrieved_at": "2026-12-04T07:59:49Z",
+        "verification_status": "verified",
+        "evidence_count": 0,
+        "source_reference": "MSA-ARR-210810-0871"
+      }
+    },
+    {
+      "id": "ie_9vhn_ke_inspection",
+      "date": "2021-08-16",
+      "country": "KE",
+      "event": "kenya_inspection",
+      "description": "Kenyan import inspection passed; rear bodywork repair noted.",
+      "documents": [
+        {
+          "id": "doc_9vhn_ke_inspection",
+          "kind": "inspection_report",
+          "title": "Kenya inspection report (16 Aug 2021)",
+          "mime_type": "image/svg+xml",
+          "thumbnail_url": "/demo-evidence/inspection-report-kenya.svg"
+        }
+      ],
+      "source": {
+        "source_record_id": "src_9vhn_ke_inspection",
+        "provider_id": "demo-ke-inspection",
+        "organization": "DEMO Kenya Inspection Records",
+        "record_date": "2021-08-16",
+        "retrieved_at": "2026-12-04T07:59:51Z",
+        "verification_status": "verified",
+        "evidence_count": 1,
+        "source_reference": "KIR-MSA-210816-0333"
+      }
+    },
+    {
+      "id": "ie_9vhn_registration",
+      "date": "2021-08-27",
+      "country": "KE",
+      "event": "kenya_registration",
+      "description": "First registered in Kenya.",
+      "documents": [],
+      "source": {
+        "source_record_id": "src_9vhn_ke_registration",
+        "provider_id": "demo-ke-registry",
+        "organization": "DEMO Kenya Vehicle Registry",
+        "record_date": "2021-08-27",
+        "retrieved_at": "2026-12-04T07:59:52Z",
+        "verification_status": "verified",
+        "evidence_count": 0,
+        "source_reference": "KRG-2021-0827-1452"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "provider_id": "demo-uk-registry",
+      "organization": "DEMO UK Registration Records",
+      "country": "GB",
+      "kind": "api",
+      "state": "completed",
+      "records_contributed": 3,
+      "last_retrieved_at": "2026-12-04T07:59:39Z"
+    },
+    {
+      "provider_id": "demo-uk-service",
+      "organization": "DEMO UK Service Records",
+      "country": "GB",
+      "kind": "api",
+      "state": "completed",
+      "records_contributed": 4,
+      "last_retrieved_at": "2026-12-04T07:59:42Z"
+    },
+    {
+      "provider_id": "demo-uk-mot",
+      "organization": "DEMO UK Roadworthiness Records",
+      "country": "GB",
+      "kind": "api",
+      "state": "no_records",
+      "records_contributed": 0,
+      "last_retrieved_at": "2026-12-04T07:59:40Z"
+    },
+    {
+      "provider_id": "demo-uk-export",
+      "organization": "DEMO UK Export Records",
+      "country": "GB",
+      "kind": "file_import",
+      "state": "completed",
+      "records_contributed": 1,
+      "last_retrieved_at": "2026-12-04T07:59:45Z"
+    },
+    {
+      "provider_id": "demo-ke-port",
+      "organization": "DEMO Kenya Port Arrival Records",
+      "country": "KE",
+      "kind": "api",
+      "state": "completed",
+      "records_contributed": 1,
+      "last_retrieved_at": "2026-12-04T07:59:49Z"
+    },
+    {
+      "provider_id": "demo-ke-inspection",
+      "organization": "DEMO Kenya Inspection Records",
+      "country": "KE",
+      "kind": "api",
+      "state": "completed",
+      "records_contributed": 1,
+      "last_retrieved_at": "2026-12-04T07:59:51Z"
+    },
+    {
+      "provider_id": "demo-ke-registry",
+      "organization": "DEMO Kenya Vehicle Registry",
+      "country": "KE",
+      "kind": "api",
+      "state": "completed",
+      "records_contributed": 1,
+      "last_retrieved_at": "2026-12-04T07:59:52Z"
+    }
+  ],
+  "limitations": [
+    "This is a DEMO report. Every vehicle, record, provider and document in it is fictional.",
+    "Records come only from connected (demo) sources. Other organizations may hold records that are not shown here.",
+    "Missing records do not prove that an event never occurred.",
+    "This report is not a physical inspection. Have the vehicle inspected by an independent mechanic before you pay.",
+    "Readings recorded in miles are converted to kilometres (1 mi = 1.609344 km) and rounded to the nearest kilometre."
+  ]
+}
